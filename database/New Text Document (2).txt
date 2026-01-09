@@ -1,0 +1,5 @@
+SELECT * FROM automatic_expenses;
+SELECT * FROM categories;
+SELECT * FROM expenses;
+SELECT * FROM users;
+SELECT * FROM wallets;
